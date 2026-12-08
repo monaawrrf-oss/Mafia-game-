@@ -1,0 +1,29 @@
+{
+	"appId": "com.mafiavillage.shadows3d",
+	"appName": "قرية الظلال",
+	"webDir": "dist",
+	"server": {
+		"androidScheme": "https",
+		"cleartext": true
+	},
+	"android": {
+		"backgroundColor": "#0b0d17",
+		"allowMixedContent": true,
+		"webContentsDebuggingEnabled": false
+	},
+	"plugins": {
+		"ScreenOrientation": {
+			"orientation": "landscape"
+		},
+		"StatusBar": {
+			"overlaysWebView": true,
+			"style": "DARK",
+			"backgroundColor": "#0b0d17"
+		},
+		"SplashScreen": {
+			"launchShowDuration": 900,
+			"backgroundColor": "#0b0d17",
+			"showSpinner": false
+		}
+	}
+}

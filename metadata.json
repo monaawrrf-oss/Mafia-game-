@@ -1,0 +1,6 @@
+{
+  "name": "قرية الظلال — مافيا 3D",
+  "description": "لعبة مافيا ثلاثية الأبعاد للهاتف والكمبيوتر في قرية غامضة من 14 بيتًا وساحة نقاش مركزية، بدعم الغرف الجماعية المباشرة والأدوار الاستراتيجية.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
